@@ -35,7 +35,7 @@
     }
   },
   "variables": {
-    "prefix": "msagthack",
+    "prefix": "mshack",
     "suffix": "[uniqueString(resourceGroup().id, deployment().name)]",
     "storageAccountName": "[replace(format('{0}-sa-{1}', variables('prefix'), variables('suffix')), '-', '')]",
     "logAnalyticsWorkspaceName": "[format('{0}-loganalytics-{1}', variables('prefix'), variables('suffix'))]",
